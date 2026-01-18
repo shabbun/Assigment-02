@@ -1,0 +1,88 @@
+body{
+background-color: #412567;
+}
+.display-flex{
+    display: flex;
+}
+.btn{
+background-color:
+    margin: px;
+    padding: 5px;
+  border: 1px solid palevioletred;
+  border-radius: 5px;
+}
+.clasic{
+   border-radius: 25px;
+  padding: 12px 20px 12px 48px;
+  width: 201px;
+  height: 44px;
+}
+.bann{
+     border-radius: 25px;
+  padding: 12px 20px 12px 48px;
+  width: 147px;
+  height: 44px;
+}
+.navbar{
+    border: 1px solid white;
+    max-width: 1440px;
+    height: 50px;
+     justify-content: space-between;
+     align-items: center; 
+}
+.brand{
+    
+}
+.banner{
+  max-width: 1440px;
+
+}
+/* dark style */
+.text-gray{
+  color: #FFFFFF;
+}
+.nav-item{
+    align-items: center;
+    list-style: none;
+    margin-right: 30px;
+     justify-content: space-between;
+}
+.nav-link{
+   gap: 100px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16;
+}
+.images{
+  margin: 0 auto;
+  align-items: center;
+    border: 1px solid red;
+    width:116.67px;
+    height: 175px;
+}
+.banner-contient{
+  max-width:500px;
+ margin:0 auto;
+}
+.hero-section{
+    text-align: center;
+  margin: 50px auto;
+  width: 1200px;
+  height: 223;
+  line-height: 2;
+
+}
+.hero-section h2{
+ text-align: center;
+}
+.comment{
+  width: 240;
+  height: 95;
+  gap: 90px;
+  text-align: center;
+  display: flex;
+  margin: 160px 150px 120px 250px;
+}
+.comment h1{
+  color: #00FF88;
+}
